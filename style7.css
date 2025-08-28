@@ -1,0 +1,118 @@
+.container{
+    height: 600px;
+    border: 2px solid black;
+    display: flex;
+    justify-content:space-around;
+    flex-wrap: wrap;
+    gap: 10px;
+   
+}
+.c{
+    border: 1px solid red;
+    border-radius: 40px;
+    height: 260px;
+    margin-top: 10px;
+    width: 300px;
+    
+}
+.c1{
+    background-color: lightblue;
+    height: 270px;
+}
+.c2{
+    background-color: lightcoral;
+    height: 270px;
+}
+.c3{
+    background-color: lightgreen;
+    height: 270px;
+}
+.c4{
+    background-color: lightseagreen;
+    height: 270px;
+}
+.c5{
+    background-color: lightgoldenrodyellow;
+    height: 270px;
+}
+.c6{
+    background-color: lightcyan;
+    height: 270px;
+}
+.c7{
+    background-color: lightsalmon;
+    height: 270px;
+}
+.c8{
+    background-color: lightpink;
+    height: 270px;
+}
+img{
+    width: 300px;
+    height: 270px;
+    border-radius: 40px;
+}
+p{
+    opacity: 0;
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+}
+.c1:hover>.img1{
+   display: none;
+}
+.c1:hover p{
+    opacity: 1;
+    margin-top: 100px;
+    
+}
+.c2:hover>.img2{
+   display: none;
+}
+.c2:hover p{
+    opacity: 1;
+    margin-top: 100px;
+}
+.c3:hover>.img3{
+   display: none;
+}
+.c3:hover p{
+    opacity: 1;
+    margin-top: 100px;
+}
+.c4:hover>.img4{
+    display: none;
+}
+.c4:hover p{
+    opacity: 1;
+    margin-top: 100px;
+}
+.c5:hover>.img5{
+    display: none;
+}
+.c5:hover p{
+    opacity: 1;
+    margin-top: 100px;
+}
+.c6:hover>.img6{
+    display: none;
+}
+.c6:hover p{
+    opacity: 1;
+    margin-top: 100px;
+}
+.c7:hover>.img7{
+    display: none;
+}
+.c7:hover p{
+    opacity: 1;
+    margin-top: 100px;
+}
+.c8:hover>.img8{
+    display: none;
+}
+.c8:hover p{
+    opacity: 1;
+    margin-top: 100px;
+}
+
